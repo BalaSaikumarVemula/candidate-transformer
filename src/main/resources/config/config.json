@@ -1,0 +1,13 @@
+{
+        "includeFields": [
+        "candidateId",
+        "fullName",
+        "emails",
+        "phones",
+        "currentCompany",
+        "currentTitle",
+        "skills",
+        "confidenceScores",
+        "provenance"
+        ]
+}

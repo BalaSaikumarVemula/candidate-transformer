@@ -1,0 +1,54 @@
+package com.eightfold.model;
+
+public class Education {
+
+    private String institution;
+    private String degree;
+    private String field;
+    private int endYear;
+
+    public Education() {
+    }
+
+    public Education(String institution,
+                     String degree,
+                     String field,
+                     int endYear) {
+        this.institution = institution;
+        this.degree = degree;
+        this.field = field;
+        this.endYear = endYear;
+    }
+
+    public String getInstitution() {
+        return institution;
+    }
+
+    public void setInstitution(String institution) {
+        this.institution = institution;
+    }
+
+    public String getDegree() {
+        return degree;
+    }
+
+    public void setDegree(String degree) {
+        this.degree = degree;
+    }
+
+    public String getField() {
+        return field;
+    }
+
+    public void setField(String field) {
+        this.field = field;
+    }
+
+    public int getEndYear() {
+        return endYear;
+    }
+
+    public void setEndYear(int endYear) {
+        this.endYear = endYear;
+    }
+}

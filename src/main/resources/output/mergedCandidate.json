@@ -1,0 +1,58 @@
+{
+  "candidateId" : "1",
+  "fullName" : "John Doe",
+  "emails" : [ "john@example.com" ],
+  "phones" : [ "+91 9876543210" ],
+  "currentCompany" : "Google",
+  "currentTitle" : "Software Engineer",
+  "skills" : [ {
+    "name" : "Java",
+    "confidence" : 0.0,
+    "sources" : [ ]
+  }, {
+    "name" : "Spring Boot",
+    "confidence" : 0.0,
+    "sources" : [ ]
+  }, {
+    "name" : "MySQL",
+    "confidence" : 0.0,
+    "sources" : [ ]
+  } ],
+  "confidenceScores" : {
+    "emails" : 0.98,
+    "skills" : 0.92,
+    "fullName" : 0.95,
+    "phones" : 0.95,
+    "company" : 0.9,
+    "title" : 0.9
+  },
+  "provenance" : [ {
+    "field" : "candidateId",
+    "source" : "CSV",
+    "method" : "Merged"
+  }, {
+    "field" : "fullName",
+    "source" : "CSV",
+    "method" : "Merged"
+  }, {
+    "field" : "emails",
+    "source" : "CSV + Resume",
+    "method" : "Merged"
+  }, {
+    "field" : "phones",
+    "source" : "CSV + Resume",
+    "method" : "Merged"
+  }, {
+    "field" : "currentCompany",
+    "source" : "CSV",
+    "method" : "Merged"
+  }, {
+    "field" : "currentTitle",
+    "source" : "CSV",
+    "method" : "Merged"
+  }, {
+    "field" : "skills",
+    "source" : "Resume",
+    "method" : "Merged"
+  } ]
+}
